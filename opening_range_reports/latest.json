@@ -1,5 +1,5 @@
 {
-  "status": "inactive",
-  "reason": "weekend",
-  "now_et": "2026-12-12T01:24:14.925983-05:00"
+  "status": "error",
+  "reason": "no_data",
+  "now_et": "2026-12-15T05:38:16.099194-05:00"
 }
